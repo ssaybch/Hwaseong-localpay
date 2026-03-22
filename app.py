@@ -85,18 +85,18 @@ with st.sidebar:
     st.header("🔍 필터")
 
     # 파일 업로드 (선택)
-    uploaded = st.file_uploader(
-        "엑셀 파일 교체 (선택)",
-        type=["xls", "xlsx"],
-        help="파일을 올리지 않으면 기본 데이터를 사용합니다.",
-    )
-    filepath = uploaded if uploaded is not None else DATA_FILE
+    # uploaded = st.file_uploader(
+    #     "엑셀 파일 교체 (선택)",
+    #     type=["xls", "xlsx"],
+    #     help="파일을 올리지 않으면 기본 데이터를 사용합니다.",
+    # )
+    # filepath = uploaded if uploaded is not None else DATA_FILE
 
-    try:
-        df = load_data(filepath)
-    except Exception as e:
-        st.error(f"파일 로드 실패: {e}")
-        st.stop()
+    # try:
+    #     df = load_data(filepath)
+    # except Exception as e:
+    #     st.error(f"파일 로드 실패: {e}")
+    #     st.stop()
 
     # 업종 드롭다운
     top_sectors = list(SECTOR_COLORS.keys())
