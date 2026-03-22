@@ -90,8 +90,9 @@ with st.sidebar:
     #     type=["xls", "xlsx"],
     #     help="파일을 올리지 않으면 기본 데이터를 사용합니다.",
     # )
-    filepath = uploaded if uploaded is not None else DATA_FILE
-
+    # filepath = uploaded if uploaded is not None else DATA_FILE
+    filepath = DATA_FILE
+    
     try:
         df = load_data(filepath)
     except Exception as e:
