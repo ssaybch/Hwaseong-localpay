@@ -113,13 +113,14 @@ with st.sidebar:
     search_query = st.text_input("상호명 검색", placeholder="예: 카페, 학원...")
 
     # 표시 개수 제한
-    max_pins = st.slider(
-        "최대 표시 핀 수",
-        min_value=100,
-        max_value=len(df),
-        value=min(1000, len(df)),
-        step=100,
-    )
+    # max_pins = st.slider(
+    #     "최대 표시 핀 수",
+    #     min_value=100,
+    #     max_value=len(df),
+    #     value=min(1000, len(df)),
+    #     step=100,
+    # )
+    max_pins = len(df)
 
     st.divider()
 
