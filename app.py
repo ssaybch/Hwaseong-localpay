@@ -162,8 +162,7 @@ filtered = filtered.head(max_pins)
 col1, col2, col3 = st.columns(3)
 col1.metric("전체 가맹점", f"{len(df):,}개")
 col2.metric("필터 결과", f"{len(filtered):,}개")
-# col3.metric("업종", f"{filtered['업종_정제'].nunique()}개")
-col3.metric("업종", f"{filtered}")
+col3.metric("선택 업종", selected_sector if selected_sector != "전체 업종" else "전체")
 
 
 # ────────────────────────────────────────────────────
